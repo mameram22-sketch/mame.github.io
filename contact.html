@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Agent | AdamaStay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">AdamaStay</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="contact.html">Contact Agent</a></li>
+        </ul>
+    </nav>
+
+    <div class="container" style="max-width: 600px;">
+        <h2 style="text-align: center; margin-bottom: 30px;">Reserve Your Stay</h2>
+        <form id="agentForm">
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <select required>
+                <option value="">Select Hotel</option>
+                <option>Naflet Hotel</option>
+                <option>Haile Resort</option>
+                <option>Robi Hotel</option>
+            </select>
+            <textarea rows="5" placeholder="Message (Dates, Guest count...)"></textarea>
+            <button type="submit" class="luxury-btn" style="width: 100%;">Send Request</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
